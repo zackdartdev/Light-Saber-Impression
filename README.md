@@ -1,16 +1,16 @@
-# Estudo de luz com CSS
+# Layering light with CSS
 
-Um único elemento desenha a lâmina. O centro branco vem do fundo e quatro sombras ciano formam o brilho.
+One element draws the blade. A white background forms its core and four cyan shadows create the glow.
 
-## No terminal
+## Terminal
 
-Na raiz do repositório, execute os comandos abaixo.
+Run these commands from the repository root.
 
 ```sh
-# Python 3 · Ctrl+C encerra o servidor
+# Python 3 · Press Ctrl+C to stop the server
 python -m http.server 8000 --bind 127.0.0.1 --directory "lightsaber/public"
 ```
 
-## Notas de desenvolvimento
+## Development notes
 
-Abra [a página local](http://127.0.0.1:8000/teste.html). Em `assets/style/style.css`, desative primeiro a sombra de 100 px e depois a de 5 px. A primeira espalha a luz pelo fundo. A segunda define o contorno. Teste também em 360 px de largura, porque a lâmina tem largura fixa de 400 px.
+Open the [local preview](http://127.0.0.1:8000/teste.html). In `assets/style/style.css`, disable the 100 px shadow first, then the 5 px shadow. The larger radius spreads light across the background. The smaller one defines the edge. Check a 360 px viewport too, since the blade has a fixed width of 400 px.
