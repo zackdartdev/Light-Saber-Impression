@@ -28,6 +28,7 @@ body{
     width: 400px;
     height: 20px;
     background: white;
+    /* O raio curto define a borda e os maiores espalham a luz pelo fundo. */
     box-shadow: 0 0 5px #03e9f4,
                 0 0 25px #03e9f4,
                 0 0 50px #03e9f4,
